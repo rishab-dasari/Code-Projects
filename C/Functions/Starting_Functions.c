@@ -5,7 +5,7 @@
 
 // Function Definition
 /*
-    ReturnTypee function_Name(Parameters)
+    ReturnType function_Name(Parameters)
     {
     // statements
     return

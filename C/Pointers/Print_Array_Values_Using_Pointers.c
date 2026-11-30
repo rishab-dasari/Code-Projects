@@ -3,15 +3,9 @@
 #include <math.h>
 #include <string.h>
 
-int Print_Arr(int *pointerArray)
+void Print_Arr(int *pointerArray)
 {
-    int *PointerForArray;
-    PointerForArray = arr;
-    int i; 
-    for (i = 0; i < n; i++)
-    {
-        printf("value of m[0] is %d\n", *(PointerForArray + i));
-    }
+    prtinf("%d\n", *(pointerArray+0));
 }
 
 int main()
@@ -28,5 +22,5 @@ int main()
         scanf("%d", &ele);
         arr[i] = ele;
     }
-    printf("The values of the array are: ", Print_Arr(arr));
+    printf("The values of the array are: ", Print_Arr());
 }
